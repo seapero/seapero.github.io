@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://seapero.github.io/dqm4/sitemap.xml
